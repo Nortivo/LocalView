@@ -4,31 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nortivo</title>
-
-    <!-- External CSS -->
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Nortivo</h1>
-    <p class="subtitle">Simple tools. Clean design. Built with intention.</p>
+<header class="topbar">
+    <div class="shell-wide topbar-inner">
+        <a href="/" class="brand">Nortivo</a>
+        <nav class="topbar-links">
+            <a href="/localview/">Projects</a>
+            <a href="/about/">About</a>
+            <a href="/contact/">Contact</a>
+        </nav>
+    </div>
 </header>
 
-<main class="section">
-    <h2>LocalView</h2>
-    <p>A fast, lightweight offline viewer for Windows and Linux.  
-       Designed for simplicity, speed, and a clean user experience.</p>
+<main>
 
-    <a href="/localview/" class="button">Learn more</a>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="shell hero-layout">
+            <div class="hero-text">
+                <h1>Quiet tools for focused work.</h1>
+                <p>
+                    Nortivo is a small label for minimal, intentional software.  
+                    No feeds, no dashboards, no noise — just tools that stay out of your way.
+                </p>
+                <div class="hero-actions">
+                    <a href="/localview/" class="button primary">View projects</a>
+                    <a href="/about/" class="button ghost">About Nortivo</a>
+                </div>
+            </div>
+
+            <div class="hero-side">
+                <div class="hero-card">
+                    <h2>LocalView</h2>
+                    <p>A calm way to browse and work with your files locally.</p>
+                    <a href="/downloads/localview-latest.zip" class="button primary">
+                        Download
+                    </a>
+                </div>
+                <p class="hero-note">No accounts. No telemetry. No hidden sync.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro">
+        <div class="shell-narrow">
+            <h2>What Nortivo is</h2>
+            <p>
+                Nortivo is not a platform or a startup.  
+                It is a name used when something has been designed slowly, with care, and with a clear boundary of what it should and should not do.
+            </p>
+        </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="principles">
+        <div class="shell">
+            <div class="section-header">
+                <h2>Principles</h2>
+                <p>Simple rules that shape every project released under the Nortivo name.</p>
+            </div>
+
+            <div class="principles-grid">
+                <article class="card">
+                    <h3>Minimal surface</h3>
+                    <p>Interfaces stay small and predictable. No feeds, badges or engagement tricks.</p>
+                </article>
+                <article class="card">
+                    <h3>Local first</h3>
+                    <p>Where possible, data stays on your machine. No surprise uploads or hidden sync.</p>
+                </article>
+                <article class="card">
+                    <h3>Honest scope</h3>
+                    <p>Each tool does a few things well instead of pretending to be a platform.</p>
+                </article>
+                <article class="card">
+                    <h3>Long-term calm</h3>
+                    <p>Decisions are made for years of use, not launch screenshots.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Focus -->
+    <section class="focus">
+        <div class="shell focus-layout">
+            <div class="focus-text">
+                <h2>A filter, not a brand.</h2>
+                <p>
+                    Nortivo is a filter: if something carries the name, it has passed a certain bar.  
+                    It should be understandable without a manual, usable without an account, and livable without constant updates.
+                </p>
+            </div>
+
+            <div class="focus-box">
+                <p class="focus-label">Current focus</p>
+                <ul>
+                    <li>Local tools that respect storage and bandwidth</li>
+                    <li>Interfaces that feel calm on small and large screens</li>
+                    <li>Workflows that don’t depend on a cloud backend</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
 </main>
 
-<footer>
-    © 2026 Nortivo
+<footer class="footer">
+    <div class="shell-wide footer-inner">
+        <div class="footer-left">
+            <span class="footer-brand">Nortivo</span>
+            <span>© 2026</span>
+        </div>
+        <div class="footer-links">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Cookies</a>
+            <a href="/contact/">Contact</a>
+        </div>
+    </div>
 </footer>
 
-<!-- External JS -->
-<script src="/script.js"></script>
+<button id="backToTop" class="back-to-top">↑</button>
 
+<script src="script.js"></script>
 </body>
 </html>
